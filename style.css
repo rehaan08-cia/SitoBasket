@@ -1,0 +1,86 @@
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f1f8;
+    color: #222222;
+    line-height: 1.6;
+    max-width: 850px;
+    margin: 40px auto;
+    padding: 30px 40px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(85, 37, 131, 0.12);
+    border-top: 8px solid #FDB927;
+}
+
+
+html {
+    background-color: #ece6f3;
+}
+
+h1 {
+    text-align: center;
+    color: #552583;
+    font-size: 2.8rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+    padding-bottom: 15px;
+    border-bottom: 4px solid #FDB927;
+}
+
+h2 {
+    color: #552583;
+    font-size: 1.5rem;
+    margin-top: 30px;
+    margin-bottom: 12px;
+    padding-left: 12px;
+    border-left: 5px solid #FDB927;
+}
+
+p {
+    font-size: 1.05rem;
+    margin-bottom: 15px;
+    text-align: justify;
+}
+
+
+hr {
+    border: none;
+    height: 1px;
+    background: linear-gradient(to right, transparent, #FDB927, #552583, #FDB927, transparent);
+    margin: 30px 0;
+}
+
+
+ul {
+    background-color: #faf8fc;
+    border-left: 4px solid #552583;
+    padding: 15px 25px 15px 40px;
+    border-radius: 0 8px 8px 0;
+    margin: 15px 0;
+}
+
+li {
+    margin-bottom: 8px;
+    font-size: 1.02rem;
+}
+
+li::marker {
+    color: #FDB927;
+    font-weight: bold;
+}
+
+
+body {
+    margin: 15px;
+    padding: 20px;
+}
+
+h1 {
+    font-size: 2rem;
+}
+
+h2 {
+    font-size: 1.3rem;
+}
