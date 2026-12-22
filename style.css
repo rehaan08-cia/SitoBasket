@@ -1,16 +1,16 @@
 
 body {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    background-color: #f4f1f8;
-    color: #222222;
+    background-color: #2e1a49;
+    color: #803c3c;
     line-height: 1.6;
     max-width: 850px;
     margin: 40px auto;
     padding: 30px 40px;
-    background-color: #ffffff;
+    background-color: #a04747;
     border-radius: 12px;
     box-shadow: 0 8px 24px rgba(85, 37, 131, 0.12);
-    border-top: 8px solid #FDB927;
+    border-top: 2px solid #2f4b50;
 }
 
 
@@ -26,16 +26,16 @@ h1 {
     letter-spacing: 2px;
     margin-bottom: 10px;
     padding-bottom: 15px;
-    border-bottom: 4px solid #FDB927;
+    border-bottom: 4px solid #030303;
 }
 
 h2 {
-    color: #552583;
+    color: #388325;
     font-size: 1.5rem;
-    margin-top: 30px;
-    margin-bottom: 12px;
+    margin-top: 23px;
+    margin-bottom: 19px;
     padding-left: 12px;
-    border-left: 5px solid #FDB927;
+    border-left: 5px solid #000000;
 }
 
 p {
@@ -54,11 +54,11 @@ hr {
 
 
 ul {
-    background-color: #faf8fc;
-    border-left: 4px solid #552583;
+    background-color: #864cc0;
+    border-left: 4px solid #0d001a;
     padding: 15px 25px 15px 40px;
     border-radius: 0 8px 8px 0;
-    margin: 15px 0;
+    margin: 19px 0;
 }
 
 li {
