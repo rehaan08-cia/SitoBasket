@@ -15,12 +15,20 @@ body {
 
 
 html {
+ HEAD
+    
+
     background-color: #ece6f3;
+ origin/main
 }
 
 h1 {
     text-align: center;
+ HEAD
+    
+
     color: #552583;
+ origin/main
     font-size: 2.8rem;
     text-transform: uppercase;
     letter-spacing: 2px;
